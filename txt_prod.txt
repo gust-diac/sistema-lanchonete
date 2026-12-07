@@ -1,0 +1,20 @@
+01;X-Burguer;20.00
+02;X-Salada;22.00
+03;X-Bacon;25.00
+04;X-Egg;23.00
+05;X-Tudo;30.00
+06;Hamburguer Artesanal;32.00
+07;Cheeseburguer Duplo;28.00
+08;Hot Dog;15.00
+09;Hot Dog Completo;20.00
+10;Batata Frita Pequena;12.00
+11;Batata Frita Grande;20.00
+12;Onion Rings;18.00
+13;Nuggets 6 Unidades;16.00
+14;Coxinha;8.00
+15;Pastel de Queijo;10.00
+16;Pastel de Carne;12.00
+17;Refrigerante Lata;7.00
+18;Suco Natural;10.00
+19;Milkshake;18.00
+20;Agua Mineral;5.00

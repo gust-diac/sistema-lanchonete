@@ -1,0 +1,2 @@
+admin;1234;ADM
+teste;1234;COLABORADOR
